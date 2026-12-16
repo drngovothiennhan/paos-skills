@@ -1,0 +1,29 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "chia-tien",
+  "ten": "Chia tiền đều",
+  "phienBan": "1.0.0",
+  "nhom": "tinh-toan",
+  "moTa": "Chia một khoản cho nhiều người.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Luôn gọi công cụ tinh với biểu thức chia. Số tiền viết liền, không dấu chấm phân cách. Báo kết quả kèm đơn vị.",
+  "congCu": [
+    "tinh"
+  ],
+  "kichHoat": [
+    "chia đều",
+    "chia tiền",
+    "mỗi người"
+  ],
+  "vidu": [
+    {
+      "hoi": "chia 1200000 cho 5 người",
+      "goi": {
+        "cong_cu": "tinh",
+        "tham_so": {
+          "bieu_thuc": "1200000/5"
+        }
+      }
+    }
+  ]
+}

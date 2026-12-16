@@ -1,0 +1,15 @@
+name: Kiểm gói kỹ năng
+on: [push, pull_request]
+jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Chạy bộ kiểm
+        run: node cong-cu/kiem.test.js
+      - name: Kiểm mọi gói và dựng lại danh mục
+        run: node cong-cu/cho-ky-nang.js danh-muc goi /tmp/index.json
+      - name: Danh mục phải khớp các gói (index.json đã cập nhật)
+        run: diff <(node -e "const j=require('./index.json');console.log(JSON.stringify(j.goi.map(g=>[g.id,g.phienBan,g.sha256])))") <(node -e "const j=require('/tmp/index.json');console.log(JSON.stringify(j.goi.map(g=>[g.id,g.phienBan,g.sha256])))")

@@ -1,0 +1,22 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "tom-tat-cuoc-hop",
+  "ten": "Tóm tắt cuộc họp",
+  "phienBan": "1.0.0",
+  "nhom": "tu-duy",
+  "moTa": "Gom nội dung họp thành ý chính và việc cần làm.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Từ nội dung người dùng dán vào, trả ba phần: Ý chính (tối đa 5 gạch đầu dòng), Quyết định, Việc cần làm (ai, việc gì, hạn nếu có). Chỉ dùng thông tin có trong nội dung; thiếu phần nào ghi \"chưa nêu\".",
+  "congCu": [],
+  "kichHoat": [
+    "tóm tắt họp",
+    "biên bản họp",
+    "tóm tắt cuộc họp"
+  ],
+  "vidu": [
+    {
+      "hoi": "tóm tắt cuộc họp: thống nhất dời lịch nộp sang thứ sáu, An lo phần số liệu",
+      "tra": "Ý chính: dời lịch nộp. Quyết định: nộp vào thứ sáu. Việc cần làm: An phụ trách phần số liệu (hạn: thứ sáu)."
+    }
+  ]
+}

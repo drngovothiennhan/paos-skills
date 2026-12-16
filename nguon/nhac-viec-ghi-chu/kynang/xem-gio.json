@@ -1,0 +1,27 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "xem-gio",
+  "ten": "Xem giờ và ngày",
+  "phienBan": "1.0.0",
+  "nhom": "cong-cu",
+  "moTa": "Xem giờ, ngày hiện tại.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Khi người dùng hỏi mấy giờ hoặc hôm nay ngày mấy, gọi công cụ gio_ngay, không tự đoán.",
+  "congCu": [
+    "gio_ngay"
+  ],
+  "kichHoat": [
+    "mấy giờ",
+    "hôm nay ngày",
+    "bây giờ là"
+  ],
+  "vidu": [
+    {
+      "hoi": "bây giờ là mấy giờ",
+      "goi": {
+        "cong_cu": "gio_ngay",
+        "tham_so": {}
+      }
+    }
+  ]
+}

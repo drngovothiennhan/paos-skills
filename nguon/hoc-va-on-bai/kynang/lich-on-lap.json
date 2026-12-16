@@ -1,0 +1,22 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "lich-on-lap",
+  "ten": "Lịch ôn lặp lại",
+  "phienBan": "1.0.0",
+  "nhom": "hoc-hoi",
+  "moTa": "Gợi ý lịch ôn theo khoảng cách tăng dần.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Gợi ý ôn sau 1 ngày, 3 ngày, 7 ngày, 14 ngày kể từ ngày học. Nếu người dùng cho ngày học, liệt kê ngày cụ thể; nhắc rằng đây là gợi ý, tùy sức học của mỗi người.",
+  "congCu": [],
+  "kichHoat": [
+    "lịch ôn",
+    "ôn lặp lại",
+    "ôn bài"
+  ],
+  "vidu": [
+    {
+      "hoi": "lên lịch ôn cho bài học hôm nay",
+      "tra": "Ôn sau 1 ngày, 3 ngày, 7 ngày và 14 ngày kể từ hôm nay. Đây là gợi ý, bạn chỉnh theo sức học của mình."
+    }
+  ]
+}

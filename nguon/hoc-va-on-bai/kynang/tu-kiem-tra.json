@@ -1,0 +1,22 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "tu-kiem-tra",
+  "ten": "Tự kiểm tra sau bài",
+  "phienBan": "1.0.0",
+  "nhom": "hoc-hoi",
+  "moTa": "Tạo câu hỏi tự kiểm tra từ nội dung bài.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Từ nội dung người dùng dán vào, tạo 5 câu hỏi từ dễ đến khó, rồi đưa đáp án ngắn ở cuối. Chỉ hỏi điều có trong nội dung, không thêm kiến thức ngoài.",
+  "congCu": [],
+  "kichHoat": [
+    "tự kiểm tra",
+    "câu hỏi ôn",
+    "ra câu hỏi"
+  ],
+  "vidu": [
+    {
+      "hoi": "ra câu hỏi ôn từ đoạn: quang hợp là quá trình cây dùng ánh sáng tạo chất hữu cơ",
+      "tra": "1) Quang hợp là gì? 2) Cây dùng nguồn năng lượng nào để quang hợp? Đáp án: 1) Quá trình cây tạo chất hữu cơ. 2) Ánh sáng."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+name: Báo lỗi gói hoặc công cụ
+description: Gói cài không được, nội dung sai, công cụ kiểm báo lỗi.
+labels: ["loi"]
+body:
+  - type: input
+    id: goi
+    attributes: { label: Mã gói (id) }
+    validations: { required: true }
+  - type: textarea
+    id: mota
+    attributes: { label: Điều gì xảy ra?, description: Kèm các bước tái hiện. Không dán thông tin cá nhân. }
+    validations: { required: true }
+  - type: input
+    id: ban
+    attributes: { label: Phiên bản PAOS, placeholder: "Ví dụ 2.30.0" }

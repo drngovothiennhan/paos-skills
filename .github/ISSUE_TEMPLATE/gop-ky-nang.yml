@@ -1,0 +1,25 @@
+name: Đề xuất kỹ năng mới
+description: Bạn có ý tưởng kỹ năng nhưng chưa tự làm gói? Mô tả ở đây để người khác cùng làm.
+labels: ["de-xuat-ky-nang"]
+body:
+  - type: input
+    id: ten
+    attributes: { label: Tên kỹ năng, placeholder: "Ví dụ: Ôn thi theo hệ thống tạng phủ" }
+    validations: { required: true }
+  - type: textarea
+    id: viec
+    attributes: { label: Kỹ năng giúp làm việc gì?, description: Mô tả ngắn gọn, ví dụ một câu hỏi người dùng sẽ gõ. }
+    validations: { required: true }
+  - type: dropdown
+    id: nhom
+    attributes:
+      label: Nhóm
+      options: [Tư duy, Tính toán, Học hỏi, Điều hướng, Công cụ, Y khoa, Khác]
+    validations: { required: true }
+  - type: checkboxes
+    id: camket
+    attributes:
+      label: Cam kết
+      options:
+        - label: Tôi không đưa thông tin cá nhân hay nội dung có bản quyền của người khác.
+          required: true

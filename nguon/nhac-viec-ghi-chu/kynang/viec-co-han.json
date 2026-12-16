@@ -1,0 +1,30 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "viec-co-han",
+  "ten": "Thêm việc có hạn",
+  "phienBan": "1.0.0",
+  "nhom": "cong-cu",
+  "moTa": "Thêm việc kèm hạn ngày.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Gọi công cụ them_viec với tieu_de ngắn gọn. Chỉ điền han (YYYY-MM-DD) khi người dùng nói ngày cụ thể; không đoán ngày.",
+  "congCu": [
+    "them_viec"
+  ],
+  "kichHoat": [
+    "thêm việc",
+    "nhắc việc",
+    "hạn nộp"
+  ],
+  "vidu": [
+    {
+      "hoi": "thêm việc nộp báo cáo hạn 2026-12-30",
+      "goi": {
+        "cong_cu": "them_viec",
+        "tham_so": {
+          "tieu_de": "Nộp báo cáo",
+          "han": "2026-12-30"
+        }
+      }
+    }
+  ]
+}

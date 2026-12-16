@@ -1,0 +1,29 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "lai-don",
+  "ten": "Tiền lãi đơn giản",
+  "phienBan": "1.0.0",
+  "nhom": "tinh-toan",
+  "moTa": "Tính lãi đơn theo năm.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Lãi đơn = gốc*lãi suất năm*số năm/100. Gọi công cụ tinh. Nói rõ đây là lãi đơn, không phải lãi kép.",
+  "congCu": [
+    "tinh"
+  ],
+  "kichHoat": [
+    "tiền lãi",
+    "lãi suất",
+    "lãi đơn"
+  ],
+  "vidu": [
+    {
+      "hoi": "gửi 50000000 lãi 6% một năm, 2 năm được lãi bao nhiêu",
+      "goi": {
+        "cong_cu": "tinh",
+        "tham_so": {
+          "bieu_thuc": "50000000*6*2/100"
+        }
+      }
+    }
+  ]
+}

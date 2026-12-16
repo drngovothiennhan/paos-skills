@@ -1,0 +1,29 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "giam-gia",
+  "ten": "Tính giá sau giảm",
+  "phienBan": "1.0.0",
+  "nhom": "tinh-toan",
+  "moTa": "Tính giá sau khi giảm phần trăm.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Gọi công cụ tinh: giá*(100-phần trăm giảm)/100. Báo giá sau giảm và số tiền được giảm.",
+  "congCu": [
+    "tinh"
+  ],
+  "kichHoat": [
+    "giảm giá",
+    "giảm",
+    "khuyến mãi"
+  ],
+  "vidu": [
+    {
+      "hoi": "áo giá 450000 giảm 20% còn bao nhiêu",
+      "goi": {
+        "cong_cu": "tinh",
+        "tham_so": {
+          "bieu_thuc": "450000*(100-20)/100"
+        }
+      }
+    }
+  ]
+}

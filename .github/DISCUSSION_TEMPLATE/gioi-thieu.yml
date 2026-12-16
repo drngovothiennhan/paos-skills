@@ -1,0 +1,11 @@
+title: "[Giới thiệu] "
+body:
+  - type: markdown
+    attributes: { value: "Giới thiệu gói bạn đã làm hoặc cách bạn dùng PAOS. Ảnh minh họa không được chứa thông tin cá nhân." }
+  - type: input
+    id: goi
+    attributes: { label: Mã gói hoặc liên kết }
+  - type: textarea
+    id: noidung
+    attributes: { label: Gói giúp được gì? Bạn dùng thế nào? }
+    validations: { required: true }

@@ -1,0 +1,22 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "tom-tat-3-y",
+  "ten": "Tóm tắt ba ý",
+  "phienBan": "1.0.0",
+  "nhom": "hoc-hoi",
+  "moTa": "Tóm tắt bài học còn ba ý chính.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Rút nội dung thành đúng ba ý, mỗi ý một câu. Nếu nội dung có hơn ba ý quan trọng, nói rõ ý nào được lược.",
+  "congCu": [],
+  "kichHoat": [
+    "tóm tắt ba ý",
+    "ba ý chính",
+    "rút gọn bài"
+  ],
+  "vidu": [
+    {
+      "hoi": "tóm tắt ba ý của bài này",
+      "tra": "Ý 1: nêu khái niệm chính. Ý 2: nêu cách hoạt động. Ý 3: nêu ví dụ minh họa."
+    }
+  ]
+}

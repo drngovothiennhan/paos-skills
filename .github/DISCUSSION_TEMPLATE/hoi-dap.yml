@@ -1,0 +1,9 @@
+title: "[Hỏi] "
+body:
+  - type: textarea
+    id: cauhoi
+    attributes: { label: Câu hỏi của bạn, description: Nêu rõ bạn muốn làm gì và đã thử gì. Không dán khóa API hay dữ liệu bệnh nhân. }
+    validations: { required: true }
+  - type: input
+    id: ban
+    attributes: { label: Phiên bản PAOS }

@@ -1,0 +1,17 @@
+name: Báo cáo vi phạm
+description: Gói hoặc bình luận vi phạm Quy tắc ứng xử (bản quyền, y khoa sai nguy hiểm, quảng cáo, thông tin cá nhân).
+labels: ["vi-pham"]
+body:
+  - type: input
+    id: dau
+    attributes: { label: Liên kết đến nội dung }
+    validations: { required: true }
+  - type: dropdown
+    id: loai
+    attributes:
+      label: Loại vi phạm
+      options: [Bản quyền, Thông tin cá nhân, Nội dung y khoa nguy hiểm, Quảng cáo hoặc spam, Lăng mạ hoặc quấy rối, Khác]
+    validations: { required: true }
+  - type: textarea
+    id: ghichu
+    attributes: { label: Ghi chú thêm }

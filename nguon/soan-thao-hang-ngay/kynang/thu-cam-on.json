@@ -1,0 +1,22 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "thu-cam-on",
+  "ten": "Thư cảm ơn ngắn",
+  "phienBan": "1.0.0",
+  "nhom": "tu-duy",
+  "moTa": "Soạn thư cảm ơn lịch sự, ngắn gọn.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Khi người dùng nhờ viết lời cảm ơn: mở đầu bằng lời cảm ơn cụ thể, nêu một điều đã được giúp, kết bằng lời chúc. Tối đa 5 câu. Không bịa tên hay sự kiện người dùng chưa nói; thiếu thì hỏi lại.",
+  "congCu": [],
+  "kichHoat": [
+    "cảm ơn",
+    "thư cảm ơn",
+    "lời cảm ơn"
+  ],
+  "vidu": [
+    {
+      "hoi": "viết thư cảm ơn thầy đã hướng dẫn luận văn",
+      "tra": "Kính gửi thầy, em xin chân thành cảm ơn thầy đã tận tình hướng dẫn luận văn của em. Nhờ những góp ý của thầy, bài viết của em rõ ràng hơn nhiều. Kính chúc thầy nhiều sức khỏe và thành công."
+    }
+  ]
+}

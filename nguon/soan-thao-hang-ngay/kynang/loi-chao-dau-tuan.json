@@ -1,0 +1,21 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "loi-chao-dau-tuan",
+  "ten": "Lời chào đầu tuần",
+  "phienBan": "1.0.0",
+  "nhom": "tu-duy",
+  "moTa": "Viết lời chào đầu tuần cho nhóm.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Viết 2-3 câu thân thiện, nêu mục tiêu chung của tuần nếu người dùng cho biết. Giọng ấm áp, không sáo rỗng, không hứa điều chưa chắc.",
+  "congCu": [],
+  "kichHoat": [
+    "chào đầu tuần",
+    "đầu tuần"
+  ],
+  "vidu": [
+    {
+      "hoi": "viết lời chào đầu tuần cho nhóm",
+      "tra": "Chào cả nhóm, một tuần mới bắt đầu rồi. Chúng ta cùng giữ nhịp làm việc đều và hỗ trợ nhau nhé. Chúc mọi người một tuần hiệu quả."
+    }
+  ]
+}

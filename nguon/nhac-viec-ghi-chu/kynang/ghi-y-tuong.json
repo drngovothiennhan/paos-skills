@@ -1,0 +1,29 @@
+{
+  "chuan": "paos-kynang/1",
+  "id": "ghi-y-tuong",
+  "ten": "Ghi nhanh ý tưởng",
+  "phienBan": "1.0.0",
+  "nhom": "cong-cu",
+  "moTa": "Lưu một ý tưởng vào ghi chú.",
+  "tacGia": "Cộng đồng PAOS",
+  "huongDan": "Khi người dùng nói \"ghi ý tưởng\" hoặc tương tự, gọi công cụ ghi_chu với nguyên văn nội dung, không diễn giải thêm.",
+  "congCu": [
+    "ghi_chu"
+  ],
+  "kichHoat": [
+    "ghi ý tưởng",
+    "ghi nhanh",
+    "lưu ý tưởng"
+  ],
+  "vidu": [
+    {
+      "hoi": "ghi ý tưởng: làm bộ thẻ ôn bài cho lớp sáng thứ ba",
+      "goi": {
+        "cong_cu": "ghi_chu",
+        "tham_so": {
+          "noi_dung": "Ý tưởng: làm bộ thẻ ôn bài cho lớp sáng thứ ba"
+        }
+      }
+    }
+  ]
+}
