@@ -5,7 +5,7 @@ Nơi người dùng chia sẻ kỹ năng, hỏi đáp và giới thiệu cách d
 | Bạn muốn | Làm gì |
 |---|---|
 | Hỏi cách dùng | Mở **Discussions → Q&A** |
-| Khoe gói hoặc cách dùng hay | **Discussions → Giới thiệu** |
+| Khoe gói hoặc cách dùng hay | **Discussions → Show and tell** (giới thiệu) |
 | Đề xuất ý tưởng kỹ năng | **Issues → Đề xuất kỹ năng mới** |
 | Gửi gói của bạn | Làm theo [CONTRIBUTING.md](CONTRIBUTING.md), mở Pull request |
 | Báo gói lỗi | **Issues → Báo lỗi gói hoặc công cụ** |
